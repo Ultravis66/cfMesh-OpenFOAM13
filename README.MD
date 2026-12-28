@@ -1,5 +1,7 @@
 # cfMesh for OpenFOAM Foundation 13
 
+# All development efforts have moved over to tessera which includes old CFMesh functionality as well as cut cell method and offset layer boundary layer generation. No more updates will be made on this repository.
+
 A heavily modified and actively developed fork of **cfMesh** for **OpenFOAM Foundation 13**, focused on robust Cartesian/polyhedral meshing and boundary-layer generation for difficult CFD geometry.
 
 This fork is aimed particularly at geometries where conventional boundary-layer extrusion becomes fragile: turbomachinery, propellers, very thin near-wall layers, periodic-sector boundaries, sharp features, multi-patch junctions, and strong refinement transitions.
